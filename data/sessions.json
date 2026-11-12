@@ -10301,7 +10301,7 @@
         "date": "2026-10-28",
         "sets": [
             {
-                "label": "reels",
+                "label": "mixed",
                 "tunes": [
                     {
                         "tuneId": "farewell-to-connaught-33440",
@@ -10317,12 +10317,7 @@
                         "tuneId": "the-old-bush-p5ivj",
                         "key": "Dmix",
                         "url": "https://thesession.org/tunes/1499#setting57077"
-                    }
-                ]
-            },
-            {
-                "label": "jigs",
-                "tunes": [
+                    },
                     {
                         "tuneId": "shandon-bells-40gfd",
                         "url": "https://thesession.org/tunes/1200"
@@ -10334,12 +10329,7 @@
                     {
                         "tuneId": "the-geese-in-the-bog-dvxsf",
                         "url": "https://thesession.org/tunes/43"
-                    }
-                ]
-            },
-            {
-                "label": "jigs",
-                "tunes": [
+                    },
                     {
                         "tuneId": "the-swallowtail-fx9sk",
                         "key": "Edor",
@@ -10359,12 +10349,7 @@
                         "tuneId": "the-trip-to-sligo-48b3c",
                         "key": "Em",
                         "url": "https://thesession.org/tunes/397#setting27113"
-                    }
-                ]
-            },
-            {
-                "label": "reels",
-                "tunes": [
+                    },
                     {
                         "tuneId": "greigs-pipes-kt7od",
                         "key": "G",
@@ -10379,12 +10364,7 @@
                         "tuneId": "the-maids-of-mount-kisco-ne0zm",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/432#setting27982"
-                    }
-                ]
-            },
-            {
-                "label": "reels",
-                "tunes": [
+                    },
                     {
                         "tuneId": "the-fishermans-island-o0fwe",
                         "key": "D",
@@ -10404,12 +10384,7 @@
                         "tuneId": "kilty-town-s21qp",
                         "key": "G",
                         "url": "https://thesession.org/tunes/536#setting42017"
-                    }
-                ]
-            },
-            {
-                "label": "jigs",
-                "tunes": [
+                    },
                     {
                         "tuneId": "sliabh-russell-78io8",
                         "key": "Ador",
@@ -10424,12 +10399,7 @@
                         "tuneId": "the-old-favourite-cr79b",
                         "key": "G",
                         "url": "https://thesession.org/tunes/56#setting56588"
-                    }
-                ]
-            },
-            {
-                "label": "reels",
-                "tunes": [
+                    },
                     {
                         "tuneId": "the-mountain-road-zaitf",
                         "key": "D",
@@ -10444,12 +10414,7 @@
                         "tuneId": "lad-obeirnes-bf406",
                         "key": "G",
                         "url": "https://thesession.org/tunes/406#setting406"
-                    }
-                ]
-            },
-            {
-                "label": "jigs",
-                "tunes": [
+                    },
                     {
                         "tuneId": "the-donegal-lass-c0422",
                         "key": "D",
@@ -10469,12 +10434,7 @@
                         "tuneId": "the-gallowglass-c72f1",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/1369#setting35215"
-                    }
-                ]
-            },
-            {
-                "label": "reels",
-                "tunes": [
+                    },
                     {
                         "tuneId": "teampall-an-ghleanntain-h6joy",
                         "key": "D",
@@ -10489,12 +10449,7 @@
                         "tuneId": "the-gravel-walks-6oa07",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/42#setting50818"
-                    }
-                ]
-            },
-            {
-                "label": "polkas",
-                "tunes": [
+                    },
                     {
                         "tuneId": "ger-the-rigger-l2hp6",
                         "key": "Ador",
@@ -10514,12 +10469,7 @@
                         "tuneId": "ballydesmond-polka-no-2-57d90",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/238#setting12940"
-                    }
-                ]
-            },
-            {
-                "label": "reels",
-                "tunes": [
+                    },
                     {
                         "tuneId": "the-glen-road-to-carrick-0b489",
                         "key": "D",
@@ -10529,12 +10479,7 @@
                         "tuneId": "the-wild-irishman-48d5c",
                         "key": "D",
                         "url": "https://thesession.org/tunes/1027#setting40793"
-                    }
-                ]
-            },
-            {
-                "label": "reels",
-                "tunes": [
+                    },
                     {
                         "tuneId": "cooleys-mxq5i",
                         "key": "Edor",
@@ -10550,7 +10495,8 @@
                         "key": "G",
                         "url": "https://thesession.org/tunes/629#setting629"
                     }
-                ]
+                ],
+                "notes": "Long medley night: sets ran ~25 tunes each, exact set breaks not recorded. Logged as one continuous set."
             }
         ],
         "links": []
