@@ -10507,7 +10507,7 @@
         "date": "2026-12-16",
         "sets": [
             {
-                "label": "mixed",
+                "label": "jigs",
                 "tunes": [
                     {
                         "tuneId": "the-lark-in-the-morning-qe75o",
@@ -10523,7 +10523,12 @@
                         "tuneId": "the-cliffs-of-moher-h2kgs",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/12#setting57749"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "slip jigs",
+                "tunes": [
                     {
                         "tuneId": "ofarrells-9bxab",
                         "key": "G",
@@ -10538,7 +10543,12 @@
                         "tuneId": "snowy-path-the-q4sgr",
                         "key": "D",
                         "url": "https://thesession.org/tunes/104#setting104"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
                     {
                         "tuneId": "the-salamanca-khlmq",
                         "key": "D",
@@ -10553,7 +10563,12 @@
                         "tuneId": "the-sally-gardens-2blbn",
                         "key": "G",
                         "url": "https://thesession.org/tunes/98#setting48123"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
                     {
                         "tuneId": "the-golden-keyboard-7a76d",
                         "key": "Edor",
@@ -10563,7 +10578,12 @@
                         "tuneId": "farrel-ogaras-v2ply",
                         "key": "D",
                         "url": "https://thesession.org/tunes/234#setting12934"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
                     {
                         "tuneId": "the-woman-of-the-house-6r2an",
                         "key": "G",
@@ -10578,7 +10598,12 @@
                         "tuneId": "the-congress-pph23",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/208#setting44838"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
                     {
                         "tuneId": "the-tar-road-to-sligo-6b75d",
                         "key": "D",
@@ -10593,7 +10618,12 @@
                         "tuneId": "health-to-the-ladies-1p6lm",
                         "key": "D",
                         "url": "https://thesession.org/tunes/327#setting36669"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
                     {
                         "tuneId": "the-swallowtail-fx9sk",
                         "key": "Edor",
@@ -10608,12 +10638,22 @@
                         "tuneId": "morrisons-z9hr0",
                         "key": "Edor",
                         "url": "https://thesession.org/tunes/71#setting55998"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
                     {
                         "tuneId": "the-trip-to-sligo-48b3c",
                         "key": "Em",
                         "url": "https://thesession.org/tunes/397#setting43529"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
                     {
                         "tuneId": "tripping-up-the-stairs-ft5yt",
                         "key": "D",
@@ -10623,7 +10663,12 @@
                         "tuneId": "frahers-8ddn2",
                         "key": "Dmix",
                         "url": "https://thesession.org/tunes/992#setting25786"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
                     {
                         "tuneId": "the-sheep-in-the-boat-fxd0k",
                         "key": "Edor",
@@ -10638,7 +10683,12 @@
                         "tuneId": "out-on-the-ocean-dvhpc",
                         "key": "G",
                         "url": "https://thesession.org/tunes/108#setting54280"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
                     {
                         "tuneId": "lucy-campbell-91e90",
                         "key": "D",
@@ -10653,7 +10703,12 @@
                         "tuneId": "the-boys-of-malin-se9ym",
                         "key": "A",
                         "url": "https://thesession.org/tunes/11#setting42321"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
                     {
                         "tuneId": "the-geese-in-the-bog-dvxsf",
                         "key": "Am",
@@ -10668,7 +10723,12 @@
                         "tuneId": "the-battering-ram-xjmh6",
                         "key": "G",
                         "url": "https://thesession.org/tunes/382#setting49262"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
                     {
                         "tuneId": "miss-monaghan-pmgb8",
                         "key": "D",
@@ -10683,7 +10743,12 @@
                         "tuneId": "the-star-of-munster-cngrn",
                         "key": "Ador",
                         "url": "https://thesession.org/tunes/197#setting46402"
-                    },
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
                     {
                         "tuneId": "the-spike-island-lasses-9b0bl",
                         "key": "D",
@@ -10694,8 +10759,7 @@
                         "key": "Dmix",
                         "url": "https://thesession.org/tunes/1499#setting44810"
                     }
-                ],
-                "notes": "Set breaks not recorded; logged as one continuous set in the order played."
+                ]
             }
         ],
         "links": []
