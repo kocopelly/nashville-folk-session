@@ -10763,5 +10763,225 @@
             }
         ],
         "links": []
+    },
+    {
+        "id": "sess_2026-12-23",
+        "seriesId": "quinns-irish",
+        "date": "2026-12-23",
+        "sets": [
+            {
+                "label": "jigs",
+                "tunes": [
+                    {
+                        "tuneId": "the-lark-in-the-morning-qe75o",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/62#setting36615"
+                    },
+                    {
+                        "tuneId": "jimmy-wards-wfwwc",
+                        "key": "G",
+                        "url": "https://thesession.org/tunes/793#setting27354"
+                    },
+                    {
+                        "tuneId": "the-cliffs-of-moher-h2kgs",
+                        "key": "Ador",
+                        "url": "https://thesession.org/tunes/12#setting32781"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "the-golden-keyboard-7a76d",
+                        "key": "Edor",
+                        "url": "https://thesession.org/tunes/36#setting58748"
+                    },
+                    {
+                        "tuneId": "rakish-paddy-9b9ab",
+                        "key": "Ador",
+                        "url": "https://thesession.org/tunes/86#setting12601"
+                    },
+                    {
+                        "tuneId": "the-green-mountain-q8p7v",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/166#setting54450"
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
+                    {
+                        "tuneId": "the-star-above-the-garter-mwivk",
+                        "key": "Dmix",
+                        "url": "https://thesession.org/tunes/1398#setting30712"
+                    },
+                    {
+                        "tuneId": "the-kesh-yh0tl",
+                        "key": "G",
+                        "url": "https://thesession.org/tunes/55#setting57036"
+                    },
+                    {
+                        "tuneId": "tatter-jack-walsh-el7iv",
+                        "key": "Dmix",
+                        "url": "https://thesession.org/tunes/1638#setting45499"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "john-brennans-fpdhl",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/404#setting404"
+                    },
+                    {
+                        "tuneId": "the-gooseberry-bush-64f18",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/2732#setting38857"
+                    }
+                ]
+            },
+            {
+                "label": "christmas",
+                "tunes": [
+                    {
+                        "tuneId": "jingle-bells-ehn18"
+                    },
+                    {
+                        "tuneId": "christmas-eve-ujhub",
+                        "url": "https://thesession.org/tunes/440"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "the-maids-of-mount-kisco-ne0zm",
+                        "key": "Ador",
+                        "url": "https://thesession.org/tunes/432#setting432"
+                    },
+                    {
+                        "tuneId": "greigs-pipes-kt7od",
+                        "key": "G",
+                        "url": "https://thesession.org/tunes/605#setting53649"
+                    },
+                    {
+                        "tuneId": "jackie-colemans-3e4qx",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/50#setting48608"
+                    }
+                ]
+            },
+            {
+                "label": "jigs",
+                "tunes": [
+                    {
+                        "tuneId": "the-swallowtail-fx9sk",
+                        "key": "Edor",
+                        "url": "https://thesession.org/tunes/106#setting12675"
+                    },
+                    {
+                        "tuneId": "the-kesh-yh0tl",
+                        "key": "G",
+                        "url": "https://thesession.org/tunes/55#setting33885"
+                    },
+                    {
+                        "tuneId": "morrisons-z9hr0",
+                        "key": "Edor",
+                        "url": "https://thesession.org/tunes/71#setting50412"
+                    },
+                    {
+                        "tuneId": "the-trip-to-sligo-48b3c",
+                        "key": "Em",
+                        "url": "https://thesession.org/tunes/397#setting43529"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "the-belles-of-tipperary-z7scs",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/769#setting13891"
+                    },
+                    {
+                        "tuneId": "lad-obeirnes-bf406",
+                        "key": "G",
+                        "url": "https://thesession.org/tunes/406#setting32431"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "orourkes-esf61",
+                        "key": "Amix",
+                        "url": "https://thesession.org/tunes/90#setting90"
+                    },
+                    {
+                        "tuneId": "the-heather-breeze-xa81a",
+                        "key": "G",
+                        "url": "https://thesession.org/tunes/411#setting411"
+                    },
+                    {
+                        "tuneId": "the-boys-of-malin-se9ym",
+                        "key": "A",
+                        "url": "https://thesession.org/tunes/11#setting11"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "devannys-goat-l3fv6",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/2881#setting28166"
+                    },
+                    {
+                        "tuneId": "the-earls-chair-abctq",
+                        "key": "D",
+                        "url": "https://thesession.org/tunes/221#setting47983"
+                    },
+                    {
+                        "tuneId": "the-watchmaker-biz1l",
+                        "key": "Am",
+                        "url": "https://thesession.org/tunes/708#setting53392"
+                    }
+                ]
+            },
+            {
+                "label": "reels",
+                "tunes": [
+                    {
+                        "tuneId": "farewell-to-connaught-33440",
+                        "key": "Dmix",
+                        "url": "https://thesession.org/tunes/981#setting14182"
+                    },
+                    {
+                        "tuneId": "dinny-obriens-soepx",
+                        "key": "Dmix",
+                        "url": "https://thesession.org/tunes/1667#setting46177"
+                    },
+                    {
+                        "tuneId": "the-man-of-aran-3zx6z",
+                        "key": "Bm",
+                        "url": "https://thesession.org/tunes/973#setting973"
+                    },
+                    {
+                        "tuneId": "mcdonaghs-4623a",
+                        "key": "Edor",
+                        "url": "https://thesession.org/tunes/1963#setting1963"
+                    }
+                ]
+            }
+        ],
+        "links": []
     }
 ]
