@@ -6130,5 +6130,73 @@
         "external": {
             "thesession": 1754
         }
+    },
+    "john-brennans-fpdhl": {
+        "id": "john-brennans-fpdhl",
+        "name": "John Brennan's",
+        "type": "reel",
+        "tradition": "irish",
+        "aliases": [
+            "Brennan's",
+            "Brennan's Fancy",
+            "John Brennan From Sligo",
+            "John Brennan's Favourite",
+            "Molloy's Favourite"
+        ],
+        "commonKeys": [
+            "D"
+        ],
+        "url": "https://thesession.org/tunes/404",
+        "external": {
+            "thesession": 404
+        }
+    },
+    "orourkes-esf61": {
+        "id": "orourkes-esf61",
+        "name": "O'Rourke's",
+        "type": "reel",
+        "tradition": "irish",
+        "aliases": [
+            "O'Keefe's",
+            "Rogue's",
+            "The Westport Chorus",
+            "The Wild Irishman"
+        ],
+        "commonKeys": [
+            "Amix"
+        ],
+        "url": "https://thesession.org/tunes/90",
+        "external": {
+            "thesession": 90
+        }
+    },
+    "the-watchmaker-biz1l": {
+        "id": "the-watchmaker-biz1l",
+        "name": "The Watchmaker",
+        "type": "reel",
+        "tradition": "irish",
+        "aliases": [
+            "The Matchmaker's Daughter",
+            "Neil Gow's Second Wife",
+            "Niel Gow's Wife"
+        ],
+        "commonKeys": [
+            "Ador",
+            "Am"
+        ],
+        "url": "https://thesession.org/tunes/708",
+        "external": {
+            "thesession": 708
+        }
+    },
+    "jingle-bells-ehn18": {
+        "id": "jingle-bells-ehn18",
+        "name": "Jingle Bells",
+        "type": "other",
+        "tradition": "other",
+        "aliases": [],
+        "commonKeys": [],
+        "external": {},
+        "notes": "Christmas tune played at the session (not on thesession.org)."
     }
 }
